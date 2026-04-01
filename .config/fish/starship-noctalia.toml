@@ -1,0 +1,144 @@
+format = """
+[░▒▓](#f2f2f3)\
+$os\
+[](bg:#6783e4 fg:#f2f2f3)\
+$directory\
+[](fg:#6783e4 bg:#616676)\
+$git_branch\
+$git_status\
+[](fg:#616676 bg:#282d3e)\
+$nodejs\
+$rust\
+$golang\
+$php\
+$java\
+$julia\
+$ocaml\
+$zig\
+$lua\
+$python\
+$ruby\
+$dart\
+$c\
+[](fg:#282d3e bg:#181b25)\
+$time\
+[ ](fg:#181b25)\
+\n$character"""
+
+[directory]
+style = "fg:#f2f2f3 bg:#6783e4"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[directory.substitutions]
+"Documents" = "󰈙 "
+"Downloads" = " "
+"Music" = " "
+"Pictures" = " "
+
+[os]
+disabled = false
+style = 'bg:#f2f2f3 fg:#181b25'
+
+[os.symbols]
+Windows = " 󰍲 "
+Ubuntu = " 󰕈 "
+SUSE = "  "
+Raspbian = " 󰐿 "
+Mint = " 󰣭 "
+Macos = " 󰀵 "
+Manjaro = "  "
+Linux = " 󰌽 "
+Gentoo = " 󰣨 "
+Fedora = " 󰣛 "
+Alpine = "  "
+Amazon = "  "
+Android = "  "
+Arch = " 󰣇 "
+Artix = " 󰣇 "
+CentOS = "  "
+Debian = " 󰣚 "
+Redhat = " 󱄛 "
+RedHatEnterprise = " 󱄛 "
+Pop = "  "
+
+[git_branch]
+symbol = ""
+style = "bg:#616676"
+format = '[[ $symbol $branch ](fg:#6783e4 bg:#616676)]($style)'
+
+[git_status]
+style = "bg:#616676"
+format = '[[($all_status$ahead_behind )](fg:#6783e4 bg:#616676)]($style)'
+
+[nodejs]
+symbol = ""
+style = "bg:#282d3e"
+format = '[[ $symbol ($version) ](fg:#6783e4 bg:#282d3e)]($style)'
+
+[rust]
+symbol = ""
+style = "bg:#282d3e"
+format = '[[ $symbol ($version) ](fg:#6783e4 bg:#282d3e)]($style)'
+
+[golang]
+symbol = ""
+style = "bg:#282d3e"
+format = '[[ $symbol ($version) ](fg:#6783e4 bg:#282d3e)]($style)'
+
+[php]
+symbol = ""
+style = "bg:#282d3e"
+format = '[[ $symbol ($version) ](fg:#6783e4 bg:#282d3e)]($style)'
+
+[java]
+symbol = ""
+style = "bg:#282d3e"
+format = '[[ $symbol ($version) ](fg:#6783e4 bg:#282d3e)]($style)'
+
+[julia]
+symbol = ""
+style = "bg:#282d3e"
+format = '[[ $symbol ($version) ](fg:#6783e4 bg:#282d3e)]($style)'
+
+[ocaml]
+symbol = ""
+style = "bg:#282d3e"
+format = '[[ $symbol ($version) ](fg:#6783e4 bg:#282d3e)]($style)'
+
+[zig]
+symbol = ""
+style = "bg:#282d3e"
+format = '[[ $symbol ($version) ](fg:#6783e4 bg:#282d3e)]($style)'
+
+[lua]
+symbol = ""
+style = "bg:#282d3e"
+format = '[[ $symbol ($version) ](fg:#6783e4 bg:#282d3e)]($style)'
+
+[python]
+symbol = ""
+style = "bg:#282d3e"
+format = '[[ $symbol ($version) ](fg:#6783e4 bg:#282d3e)]($style)'
+
+[ruby]
+symbol = ""
+style = "bg:#282d3e"
+format = '[[ $symbol ($version) ](fg:#6783e4 bg:#282d3e)]($style)'
+
+[dart]
+symbol = ""
+style = "bg:#282d3e"
+format = '[[ $symbol ($version) ](fg:#6783e4 bg:#282d3e)]($style)'
+
+[c]
+symbol = "󰬊"
+style = "bg:#282d3e"
+format = '[[ $symbol ($version) ](fg:#6783e4 bg:#282d3e)]($style)'
+
+[time]
+disabled = false
+time_format = "%R"                                                                                              # Hour:Minute Format
+style = "bg:#181b25"
+format = '[[  $time ](fg:#282d3e bg:#181b25)]($style)'

@@ -1,0 +1,7 @@
+millennium
+noctalia-shell
+paru
+paru-debug
+python-pywalfox
+tty-clock
+vesktop-bin
